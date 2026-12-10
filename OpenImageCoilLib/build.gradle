@@ -1,0 +1,74 @@
+apply from: "$rootDir/gradle/lib.gradle"
+//apply from: "$rootDir/gradle/publish.gradle"
+apply plugin: "kotlin-parcelize"
+apply plugin: "kotlin-android"
+apply plugin: "maven-publish"
+
+def moduleId = "com.github.MosaviOrg.OpenImage"
+
+def localProps = new Properties()
+def lp = rootProject.file("local.properties")
+if (lp.exists()) {
+    lp.withInputStream { stream ->
+        localProps.load(stream)
+    }
+}
+
+
+
+// JitPack provides the tag as VERSION.
+def moduleVersion = System.getenv("VERSION") ?: localProps.getProperty("version") ?: "0.0.1"
+
+android {
+    buildFeatures {
+        viewBinding true
+    }
+    namespace 'com.flyjingfish.openimagecoillib'
+//    kotlinOptions {
+//        jvmTarget = "1.8"
+//    }
+}
+kotlin {
+    jvmToolchain(21)
+}
+dependencies {
+    api project(path: ':OpenImageLib')
+    compileOnly("io.coil-kt:coil:2.4.0")
+    compileOnly("io.coil-kt.coil3:coil:3.0.3")
+    compileOnly("io.coil-kt.coil3:coil-network-okhttp:3.0.3")
+//    implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
+}
+
+//import com.vanniktech.maven.publish.AndroidSingleVariantLibrary
+//
+//mavenPublishing {
+//    configure(new AndroidSingleVariantLibrary("release", true, true))
+//}
+
+publishing {
+    publications {
+        release(MavenPublication) {
+            groupId = moduleId
+            artifactId = "open-image-coil"
+            version = moduleVersion
+
+            afterEvaluate {
+                from components.release
+            }
+
+            pom {
+                name = "Mosavi Open Image SDK"
+                description = "Mosavi Open Image SDK"
+                url = "https://github.com/MosaviOrg/OpenImage"
+
+                licenses {
+                    license {
+                        name = "The Apache License, Version 2.0"
+                        url = "http://www.apache.org/licenses/LICENSE-2.0.txt"
+                    }
+                }
+            }
+        }
+    }
+
+}

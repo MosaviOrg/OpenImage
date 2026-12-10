@@ -1,0 +1,74 @@
+apply from: "$rootDir/gradle/lib.gradle"
+//apply from: "$rootDir/gradle/publish.gradle"
+apply plugin: "kotlin-parcelize"
+apply plugin: "kotlin-android"
+apply plugin: "maven-publish"
+
+def moduleId = "com.github.MosaviOrg.OpenImage"
+
+def localProps = new Properties()
+def lp = rootProject.file("local.properties")
+if (lp.exists()) {
+    lp.withInputStream { stream ->
+        localProps.load(stream)
+    }
+}
+
+
+
+// JitPack provides the tag as VERSION.
+def moduleVersion = System.getenv("VERSION") ?: localProps.getProperty("version") ?: "0.0.1"
+
+android {
+    namespace 'com.flyjingfish.openimagefulllib'
+    packagingOptions {
+        exclude 'lib/arm64-v8a/librtmp-jni.so'
+    }
+}
+kotlin {
+    jvmToolchain(21)
+}
+dependencies {
+    api project(path: ':OpenImageCoilLib')
+    //完整版引入
+    api 'io.github.carguo:gsyvideoplayer-java:12.0.0'
+    api('io.github.carguo:gsyvideoplayer-exo2:12.0.0') {
+        exclude group: "io.antmedia", module: "rtmp-client"
+    }
+    compileOnly 'androidx.viewpager2:viewpager2:1.0.0'
+}
+
+
+//import com.vanniktech.maven.publish.AndroidSingleVariantLibrary
+//
+//mavenPublishing {
+//    configure(new AndroidSingleVariantLibrary("release", true, true))
+//}
+
+publishing {
+    publications {
+        release(MavenPublication) {
+            groupId = moduleId
+            artifactId = "open-image-full"
+            version = moduleVersion
+
+            afterEvaluate {
+                from components.release
+            }
+
+            pom {
+                name = "Mosavi Open Image SDK"
+                description = "Mosavi Open Image SDK"
+                url = "https://github.com/MosaviOrg/OpenImage"
+
+                licenses {
+                    license {
+                        name = "The Apache License, Version 2.0"
+                        url = "http://www.apache.org/licenses/LICENSE-2.0.txt"
+                    }
+                }
+            }
+        }
+    }
+
+}

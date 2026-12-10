@@ -1,0 +1,54 @@
+[
+  {
+    "type": 1,
+    "text": "沙漠",
+    "images": [
+      "https://img2.baidu.com/it/u=1029667396,504697445&fm=253&fmt=auto&app=138&f=JPEG?w=1503&h=500"
+    ]
+  },
+  {
+    "type": 1,
+    "text": "写字楼",
+    "images": [
+      "https://img1.baidu.com/it/u=3124924291,3476865151&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=4841"
+    ]
+  },
+  {
+    "type": 2,
+    "text": "桃花",
+    "coverUrl": "https://img.shipin520.com/video_cover/40/98/38/b_bBHD4Mdbsi2z1584409838-1080-v1.jpg?imageView2/1/sharpen/1/w/534/h/300",
+    "videoUrl": "https://video.shipin520.com/videos/40/94/96/b_UYkhsNEPI9Bv1584409496.mp4"
+  },
+  {
+    "type": 1,
+    "text": "中秋节快乐",
+    "images": [
+      "https://img1.baidu.com/it/u=2047568176,1434797077&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=4552"
+    ]
+  },
+  {
+    "type": 1,
+    "text": "动漫展",
+    "images": [
+      "https://img2.baidu.com/it/u=2415498875,118078114&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=889",
+      "https://pics0.baidu.com/feed/d1a20cf431adcbefd4b90b5d791d92dba2cc9f11.jpeg?token=83f645b58b11cc9351c8cf8cef6a7ee6",
+      "http://img1.baidu.com/it/u=2872324617,2662678801&fm=253&app=120&f=JPEG?w=640&h=960",
+      "https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fc-ssl.duitang.com%2Fuploads%2Fitem%2F201801%2F22%2F20180122105442_FTnGF.thumb.400_0.jpg&refer=http%3A%2F%2Fc-ssl.duitang.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1661701775&t=e5388a9e3ac767992fd9f4d42609f334",
+      "https://img0.baidu.com/it/u=376865838,605929249&fm=253&fmt=auto&app=138&f=JPG?w=300&h=500",
+      "https://img2.baidu.com/it/u=2415498875,118078114&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=889"
+    ]
+  },
+  {
+    "type": 1,
+    "text": "动漫展",
+    "images": [
+      "https://pics4.baidu.com/feed/50da81cb39dbb6fd95aa0c599b8d0d1e962b3708.jpeg?token=bf17224f51a6f4bb389e787f9c487940",
+      "https://pics4.baidu.com/feed/d439b6003af33a87448a8829a29e9f3c5243b561.jpeg?token=9f2982c975e4bc132340abf3e89cd7e0&s=FDFEA55749534BCC467D7DEA0300A032",
+      "https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fnimg.ws.126.net%2F%3Furl%3Dhttp%253A%252F%252Fdingyue.ws.126.net%252F2021%252F0529%252Fd082a060j00qtvk4j007cd200u001o0g00it011m.jpg%26thumbnail%3D650x2147483647%26quality%3D80%26type%3Djpg&refer=http%3A%2F%2Fnimg.ws.126.net&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1661701773&t=0ad52eb2d08c70ddafdab9e8aa04840d",
+      "https://img1.baidu.com/it/u=2047568176,1434797077&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=4552",
+      "https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fc-ssl.duitang.com%2Fuploads%2Fitem%2F201801%2F22%2F20180122105442_FTnGF.thumb.400_0.jpg&refer=http%3A%2F%2Fc-ssl.duitang.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1661701775&t=e5388a9e3ac767992fd9f4d42609f334",
+      "https://img0.baidu.com/it/u=376865838,605929249&fm=253&fmt=auto&app=138&f=JPG?w=300&h=500",
+      "https://img2.baidu.com/it/u=2415498875,118078114&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=889"
+    ]
+  }
+]

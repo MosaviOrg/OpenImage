@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="14dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="图片引擎"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/rg_image_os"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rb_glide"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Glide" />
+
+                <RadioButton
+                    android:id="@+id/rb_picasso"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Picasso" />
+
+                <RadioButton
+                    android:id="@+id/rb_coil"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Coil" />
+            </RadioGroup>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="图片缓存模式"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/rg_cache_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_result"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="存储目标大小" />
+
+                <RadioButton
+                    android:id="@+id/rb_original"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="包含原图" />
+
+                <RadioButton
+                    android:id="@+id/rb_none"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="没有缓存" />
+            </RadioGroup>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="大图阅读模式"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+
+            <CheckBox
+                android:id="@+id/cb_read"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="阅读模式" />
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/btn_recyclerview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RecyclerView"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="聊天页面"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_friends"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="朋友圈"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_kuaishou"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="快手"
+            android:textAllCaps="false" />
+        <Button
+            android:id="@+id/btn_user_detail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="用户详情"
+            android:textAllCaps="false" />
+        <Button
+            android:id="@+id/btn_custom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="重度定制大图页面"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_conner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="圆角图或圆图"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_ivs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="单独的ImageView"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_webView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WebView"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_scale_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="所有ScaleType的ImageView"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_view_pager"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ViewPager"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_listview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ListView"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_gridview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GridView"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_compose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Compose"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_memory_test"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="测试内存泄漏问题"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btn_photo_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="测试原本的PhotoView"
+            android:textAllCaps="false" />
+        <Button
+            android:id="@+id/btn_getVideo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="获取本地图片或视频"
+            android:textAllCaps="false" />
+        <Button
+            android:id="@+id/btn_clear_glide_cache"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="清除缓存"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+</ScrollView>

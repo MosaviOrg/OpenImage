@@ -1,0 +1,4 @@
+jdk:
+  - openjdk17
+install:
+  - ./gradlew :OpenImageLib:publishToMavenLocal :OpenImageFullLib:publishToMavenLocal :OpenImageCoilLib:publishToMavenLocal
