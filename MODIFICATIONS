@@ -1,0 +1,49 @@
+MODIFICATIONS
+=============
+
+This repository (MosaviOrg/OpenImage) is a modified version of OpenImage by
+FlyJingFish (https://github.com/FlyJingFish/OpenImage), licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+As required by section 4(b) of the Apache License, Version 2.0, this file
+states which files were changed. Modifications by Mosavi, 2026.
+
+Base: upstream branch master at commit 100d72f (2026-06-10, version 2.5.2).
+This fork does not share git history with upstream, so the base was chosen
+as the upstream master commit whose tree is closest to this fork (fewest
+differing files). The list below is the result of
+`git diff --name-status 100d72f HEAD` (M = modified, A = added by Mosavi,
+D = deleted by Mosavi). Files not listed are unchanged from that commit.
+
+Build and publishing
+--------------------
+M  build.gradle                                  Android Gradle Plugin 8.13.2, Kotlin 2.2.20 and the Compose compiler plugin; compileSdk/targetSdk 35, minSdk 26.
+M  gradle/wrapper/gradle-wrapper.properties      Gradle 8.13.
+M  gradle/wrapper/gradle-wrapper.jar             Gradle wrapper regenerated for Gradle 8.13.
+M  gradlew                                       Gradle wrapper script regenerated for Gradle 8.13.
+M  gradlew.bat                                   Gradle wrapper script regenerated for Gradle 8.13.
+A  jitpack.yml                                   JitPack build: JDK 17, publishes OpenImageLib, OpenImageFullLib and OpenImageCoilLib.
+M  OpenImageLib/build.gradle                     JitPack maven-publish setup (com.github.MosaviOrg.OpenImage:open-image, Apache-2.0 license in the POM) instead of the Sonatype plugin; Kotlin JVM toolchain 21.
+M  OpenImageFullLib/build.gradle                 Same JitPack publishing (open-image-full); depends on OpenImageCoilLib instead of OpenImageGlideLib; GSYVideoPlayer 12.0.0 without the RTMP client.
+M  OpenImageCoilLib/build.gradle                 Same JitPack publishing (open-image-coil); Kotlin JVM toolchain 21.
+M  OpenImageGlideLib/build.gradle                Kotlin JVM toolchain 21.
+
+Library source
+--------------
+M  OpenImageLib/src/main/java/com/flyjingfish/openimagelib/BaseFragment.java           imageDetail field made public.
+M  OpenImageLib/src/main/java/com/flyjingfish/openimagelib/BaseImageFragment.java      Option to skip loading the large image (setLoadBigImage); hide the loading indicator on completion.
+M  OpenImageLib/src/main/java/com/flyjingfish/openimagelib/OpenImageActivity.java      Finish instead of throwing when no video fragment or download helper is set; preload only when preloadCount > 0; indicator disabled.
+M  OpenImageLib/src/main/java/com/flyjingfish/openimagelib/OpenImageDetail.java        Class made public.
+M  OpenImageLib/src/main/java/com/flyjingfish/openimagelib/photoview/PhotoViewAttacher.java  Out-of-range scale no longer throws.
+M  OpenImageFullLib/src/main/java/com/flyjingfish/openimagefulllib/GSYVideoPlayer.java            mute flag made public static.
+M  OpenImageFullLib/src/main/java/com/flyjingfish/openimagefulllib/GSYVideoPlayerManager.java     Reuse the Exo2PlayerManager from GSYVideoPlayer's PlayerFactory when available.
+M  OpenImageFullLib/src/main/java/com/flyjingfish/openimagefulllib/OpenImageFullInitProvider.java Default download helper uses Coil instead of Glide.
+M  OpenImageFullLib/src/main/java/com/flyjingfish/openimagefulllib/StandardOpenImageVideoPlayer2.java  Play button visibility control; touch seek, volume and brightness gestures disabled.
+M  OpenImageFullLib/src/main/java/com/flyjingfish/openimagefulllib/VideoPlayerFragment.java       Video scaling disabled by default.
+M  OpenImageFullLib/src/main/res/layout/open_image_layout_videos2.xml                             Removed the fullscreen button, bottom progress bar and top bar from the video layout.
+
+Demo app
+--------
+M  app/build.gradle                              Compose compiler plugin and Java/Kotlin 17 for the new toolchain; upstream demo signing key configuration removed (debug signing is used).
+M  app/src/main/java/com/flyjingfish/openimage/activity/MainActivity.java   Uses the Coil helpers instead of the Glide helpers.
+D  openimagekey                                  Upstream demo keystore removed (the demo app now uses the local Android debug key).
