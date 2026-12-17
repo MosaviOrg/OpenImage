@@ -30,14 +30,6 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
-    signingConfigs {
-        release {
-            storeFile file('../openimagekey')
-            storePassword '123456'
-            keyAlias 'key0'
-            keyPassword '123456'
-        }
-    }
     flavorDimensions "env"
     productFlavors {
         coil2 {
@@ -51,13 +43,12 @@ android {
         debug {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            signingConfig signingConfigs.release
-
         }
         release {
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            signingConfig signingConfigs.release
+            // Demo app only: signed with the local Android debug key. Not part of the JitPack build.
+            signingConfig signingConfigs.debug
         }
     }
     namespace 'com.flyjingfish.openimage'
